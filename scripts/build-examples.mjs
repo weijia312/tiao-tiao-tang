@@ -382,7 +382,7 @@ const html = `<!doctype html>
     text-align: center; background: var(--card); border: 1px dashed #e8cfa3;
     border-radius: 24px; padding: 30px 18px 22px;
   }
-  .author-card img { width: calc(var(--icon-size) * 2.2); height: calc(var(--icon-size) * 2.2); display: block; margin: 0 auto; }
+  .author-card img { width: calc(var(--icon-size) * 3.4); max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 18px; }
   footer { margin-top: 30px; color: var(--muted); font-size: 13.5px; line-height: 1.7; }
   code { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
 </style>
@@ -410,17 +410,17 @@ const html = `<!doctype html>
   <section class="grid" id="grid" aria-label="图标例子"></section>
   <section class="author" aria-label="作者本地生成的例子">
     <h2>作者本地生成的例子</h2>
-    <p class="sub">这两枚是作者在本地按同一套规范生成的静态 SVG，原样收录，未做修改。</p>
+    <p class="sub">这两枚是作者在本地用 GPT-6.3 按本 Skill 生成的，下方 GIF 是动态效果演示（循环播放）；原始 SVG 文件原样保留在 <code>examples/author/</code>。生成内容的质量与所用模型有关，换模型生成同一需求，结果会有差别。</p>
     <div class="author-grid">
       <article class="author-card">
-        <img src="author/kitten.svg" alt="抬爪的小猫">
+        <img src="author/kitten.gif" alt="抬爪的小猫（GIF 动画演示）" width="320" height="320">
         <div class="name">小猫</div>
-        <div class="action">抬爪 · 静态 SVG · <code>examples/author/kitten.svg</code></div>
+        <div class="action">抬爪、眨眼、摆尾 · GPT-6.3 生成 · GIF 演示 <code>examples/author/kitten.gif</code>，原文件 <code>kitten.svg</code></div>
       </article>
       <article class="author-card">
-        <img src="author/puppy.svg" alt="摇尾巴的小狗">
+        <img src="author/puppy.gif" alt="摇尾巴的小狗（GIF 动画演示）" width="320" height="320">
         <div class="name">小狗</div>
-        <div class="action">摇尾巴 · 静态 SVG · <code>examples/author/puppy.svg</code></div>
+        <div class="action">摇尾巴、耳朵联动、吐舌头 · GPT-6.3 生成 · GIF 演示 <code>examples/author/puppy.gif</code>，原文件 <code>puppy.svg</code></div>
       </article>
     </div>
   </section>
