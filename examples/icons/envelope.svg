@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 31 29" width="124" height="116" role="img" aria-labelledby="title desc">
+  <title id="title">消息 · 信封</title>
+  <desc id="desc">跳跳糖糖果色扁平图标，静止态。</desc>
+  <path d="M5.9 24.1 C5.9 23.41 10.198 22.85 15.5 22.85 C20.802 22.85 25.1 23.41 25.1 24.1 C25.1 24.79 20.802 25.35 15.5 25.35 C10.198 25.35 5.9 24.79 5.9 24.1 Z" fill="#5B4A68" opacity="0.14"/>
+      <path d="M6.2 5.8 H24.8 Q27 5.8 27 8 V20.9 Q27 23.1 24.8 23.1 H6.2 Q4 23.1 4 20.9 V8 Q4 5.8 6.2 5.8 Z" fill="#D93B47"/>
+      <path d="M4.2 6.4 Q4.2 5.0 5.8 5.0 H25.2 Q26.8 5.0 26.8 6.4 L26.8 8.9 L15.5 16.5 L4.2 8.9 Z" fill="#FF5056" opacity="0"/>
+      <path d="M8.9 7.4 H22.1 Q23.3 7.4 23.3 8.6 V19.4 Q23.3 20.6 22.1 20.6 H8.9 Q7.7 20.6 7.7 19.4 V8.6 Q7.7 7.4 8.9 7.4 Z" fill="#FFFFFF"/>
+      <path d="M10.1 11 L20.9 11" fill="none" stroke="#8DDEF3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10.1 14.1 L18.2 14.1" fill="none" stroke="#FFB3BA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4 7.7 L15.5 15.9 L27 7.7 V20.9 Q27 23.1 24.8 23.1 H6.2 Q4 23.1 4 20.9 Z" fill="#FF7A7F"/>
+      <path d="M4 7.7 L15.5 15.9 L10.8 23.1 H6.2 Q4 23.1 4 20.9 Z" fill="#FF5056" opacity="0.55"/>
+      <path d="M27 7.7 L15.5 15.9 L20.2 23.1 H24.8 Q27 23.1 27 20.9 Z" fill="#FF5056" opacity="0.35"/>
+      <path d="M4.2 6.4 Q4.2 5.0 5.8 5.0 H25.2 Q26.8 5.0 26.8 6.4 L26.8 8.9 L15.5 16.5 L4.2 8.9 Z" fill="#FF5056"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 31 29" width="124" height="116" role="img" aria-labelledby="title desc">
+  <title id="title">历史 · 时钟</title>
+  <desc id="desc">跳跳糖糖果色扁平图标，静止态。</desc>
+  <path d="M5.9 24.1 C5.9 23.41 10.198 22.85 15.5 22.85 C20.802 22.85 25.1 23.41 25.1 24.1 C25.1 24.79 20.802 25.35 15.5 25.35 C10.198 25.35 5.9 24.79 5.9 24.1 Z" fill="#5B4A68" opacity="0.14"/>
+      <path d="M4 12.5 C4 6.149 9.149 1 15.5 1 C21.851 1 27 6.149 27 12.5 C27 18.851 21.851 24 15.5 24 C9.149 24 4 18.851 4 12.5 Z" fill="#5BC980"/>
+      <path d="M6.2 7.2 A11.5 11.5 0 0 1 15.5 1.0 L15.5 12.5 Z" fill="#8AD86B" opacity="0.55"/>
+      <path d="M6.3 12.5 C6.3 7.419 10.419 3.3 15.5 3.3 C20.581 3.3 24.7 7.419 24.7 12.5 C24.7 17.581 20.581 21.7 15.5 21.7 C10.419 21.7 6.3 17.581 6.3 12.5 Z" fill="#FFFFFF"/>
+      <path d="M15.5 5.2 L15.5 3.8" fill="none" stroke="#256B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22.8 12.5 L24.2 12.5" fill="none" stroke="#256B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M15.5 19.8 L15.5 21.2" fill="none" stroke="#256B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M8.2 12.5 L6.8 12.5" fill="none" stroke="#256B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M15.5 12.5 L11.322 9.575" fill="none" stroke="#2E8B57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M15.5 12.5 L21.562 8.256" fill="none" stroke="#1F5138" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13.95 12.5 C13.95 11.644 14.644 10.95 15.5 10.95 C16.356 10.95 17.05 11.644 17.05 12.5 C17.05 13.356 16.356 14.05 15.5 14.05 C14.644 14.05 13.95 13.356 13.95 12.5 Z" fill="#FFC51A"/>
+</svg>

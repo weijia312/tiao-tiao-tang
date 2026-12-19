@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 31 29" width="124" height="116" role="img" aria-labelledby="title desc">
+  <title id="title">安全 · 锁</title>
+  <desc id="desc">跳跳糖糖果色扁平图标，静止态。</desc>
+  <path d="M5.9 24.1 C5.9 23.41 10.198 22.85 15.5 22.85 C20.802 22.85 25.1 23.41 25.1 24.1 C25.1 24.79 20.802 25.35 15.5 25.35 C10.198 25.35 5.9 24.79 5.9 24.1 Z" fill="#5B4A68" opacity="0.14"/>
+      <path d="M9.6 12.2 V9.6 A5.9 5.9 0 0 1 21.4 9.6 V12.2" fill="none" stroke="#7C4DBD" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M8 11.4 H23 Q25.6 11.4 25.6 14 V20.7 Q25.6 23.3 23 23.3 H8 Q5.4 23.3 5.4 20.7 V14 Q5.4 11.4 8 11.4 Z" fill="#A273D9"/>
+      <path d="M8 11.4 H23 Q25.6 11.4 25.6 14 V14.2 Q25.6 16.8 23 16.8 H8 Q5.4 16.8 5.4 14.2 V14 Q5.4 11.4 8 11.4 Z" fill="#BE9BE8"/>
+      <path d="M13.75 16.2 C13.75 15.234 14.534 14.45 15.5 14.45 C16.466 14.45 17.25 15.234 17.25 16.2 C17.25 17.166 16.466 17.95 15.5 17.95 C14.534 17.95 13.75 17.166 13.75 16.2 Z" fill="#FFFFFF"/>
+      <path d="M15.5 17.4 L15.5 20" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

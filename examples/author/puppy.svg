@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 31 29" width="320" height="320" aria-label="摇尾巴的小狗" role="img">
+<g transform="translate(2 0) scale(.27)" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="50" cy="90" rx="33" ry="4" fill="#41232B" opacity=".1"/>
+<g transform="rotate(0 67 80)">
+<path d="M61 79Q79 81 83 64L86 57Q88 53 91 57C101 79 81 90 62 87Z" fill="#E88A34"/>
+<path d="M83 64L86 57Q88 53 91 57Q93 61 93 66Q87 68 83 64" fill="#FFF2D7"/></g>
+<path d="M28 51C27 64 14 70 20 84Q22 90 32 90H62Q78 90 74 76L63 51" fill="#E88A34"/>
+<path d="M28 58Q46 55 64 58L59 88H33Z" fill="#FFF2D7"/>
+<rect x="25" y="61" width="16" height="29" rx="8" fill="#FFB443"/><rect x="23" y="79" width="20" height="12" rx="6" fill="#FFF2D7"/><path d="M30 89v-2m6 2v-2" stroke="#E88A34" stroke-width="1.6"/><rect x="52" y="61" width="16" height="29" rx="8" fill="#FFB443"/><rect x="50" y="79" width="20" height="12" rx="6" fill="#FFF2D7"/><path d="M57 89v-2m6 2v-2" stroke="#E88A34" stroke-width="1.6"/>
+<path d="M29 58Q46 65 64 58" fill="none" stroke="#FF5267" stroke-width="8"/>
+<circle cx="46.5" cy="67" r="5.3" fill="#FFCA30"/><circle cx="45" cy="65.4" r="1.5" fill="white"/>
+<g transform="translate(0 0) rotate(0 46.5 38)">
+<path d="M16 37C16 16 27 9 46.5 9S77 16 77 37Q82 60 46.5 60Q11 60 16 37" fill="#FFB443"/>
+<path d="M40 9.5Q46 8.5 53 9.5C47 22 50 33 59 39C76 49 65 60 46.5 60S17 49 34 39Q48 29 40 9.5" fill="#FFF2D7"/>
+<g transform="">
+<path transform="rotate(0 24 19)" d="M30 13C24 8 14 14 9 24C2 38 7 48 16 46C23 44 21 30 30 19Q33 15 30 13" fill="#AF582E"/>
+<ellipse cx="26" cy="43" rx="4.6" ry="2.7" fill="#FF9180"/>
+<g transform="translate(32 34) scale(1 1)"><ellipse rx="4.6" ry="5.7" fill="#41232B"/><circle cx="-1.25" cy="-2" r="1.65" fill="white"/></g></g><g transform="translate(93 0) scale(-1 1)">
+<path transform="rotate(0 24 19)" d="M30 13C24 8 14 14 9 24C2 38 7 48 16 46C23 44 21 30 30 19Q33 15 30 13" fill="#AF582E"/>
+<ellipse cx="26" cy="43" rx="4.6" ry="2.7" fill="#FF9180"/>
+<g transform="translate(32 34) scale(1 1)"><ellipse rx="4.6" ry="5.7" fill="#41232B"/><circle cx="1.25" cy="-2" r="1.65" fill="white"/></g></g>
+<g transform="translate(46.5 49) scale(1 0)"><rect x="-5.3" y="0" width="10.6" height="11" rx="5.3" fill="#FF6476"/><path d="M0 2V6" stroke="#DD3E59" stroke-width="1.5"/></g>
+<path d="M40.5 42Q40 39 46.5 39T52.5 42C52 45 49 47 46.5 47S41 45 40.5 42" fill="#41232B"/>
+<path d="M38 48Q42 54 46.5 47Q51 54 55 48" fill="none" stroke="#41232B" stroke-width="2.6"/>
+</g></g></svg>
