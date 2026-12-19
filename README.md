@@ -23,7 +23,7 @@
 
 ### 作者本地生成的例子
 
-这两枚是作者在本地按同一套规范生成的静态 SVG，原样收录，未做修改：
+这两枚是作者在本地用 GPT-6.3 按本 Skill 生成的动态 SVG，原文件原样收录，未做修改。文件里带完整的骨骼结构：尾巴、头、爪子、耳朵等部件都有 rotate 支点，闭眼弧线、肉垫、舌头以隐藏态（`opacity=0` / `scale(1 0)`）预置——单独打开是静止帧，接上驱动就能动。交互预览页 [`examples/index.html`](examples/index.html) 把同一份图形内联进页面，用一小段驱动 JS 按共享进度 `o` 和 560/420ms 缓动驱动这些支点：悬停小猫会抬爪、眨眼、摆尾，悬停小狗会摇尾巴、耳朵联动、吐舌头。
 
 <p>
   <img src="examples/author/kitten.svg" alt="抬爪的小猫" width="180">
@@ -32,6 +32,8 @@
 
 - 小猫（抬爪）：[`examples/author/kitten.svg`](examples/author/kitten.svg)
 - 小狗（摇尾巴）：[`examples/author/puppy.svg`](examples/author/puppy.svg)
+
+一点提醒：生成内容的质量与所用模型有关。这两枚的造型完成度来自 GPT-6.3；换一个模型生成同样的需求，结果会有差别，Skill 规范能约束结构和验收标准，但替代不了模型本身的造型能力。
 
 ## 三种交付形式
 
